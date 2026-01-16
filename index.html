@@ -1,0 +1,80 @@
+<html>
+    <head>
+        <title>
+            College Fest
+        </title>
+        <style>
+            h1{
+                background-color: tomato;
+            }
+        </style>
+        <script>
+            console.log("hello world")
+            //var name=prompt("Enter your name: ")
+//console.log(name)
+
+// let firstName="Anoop"
+// var lastName="A"
+// console.log(firstName + " " + lastName)
+// console.log(firstName.length)
+
+
+// var firstName2="abhi"
+
+// var age=19
+// let isAllowed=true
+// console.log(typeof(age))
+
+// var cars=['bmw','benz','audi']
+// for (var i=0;i<cars.length;i++){
+//     console.log(cars[i])
+// }
+// //java script objects notation 
+// var student={
+//     "name":"Anoop",
+//     "age":19,
+//     "phone":1234567890,
+//     "dept":"CSE"
+// }
+// console.log(student)
+// function domWorking(){
+//  var author=document.createElement("h1")
+//  author.innerText="Anoop A"
+//  author.style.fontsixe="100px"
+//  author.style.fontfamily="cursive"
+//  author.style.color="blue"
+
+//  const bodyTag=document.getElementById("body")
+//  bodyTag.appendChild(author)
+// }
+function login(){
+    const emailTag=document.getElementById("email")
+    const email=emailTag.innervalue
+
+    const passwordTag=document.getElementById("password")
+    const password=passwordTag.value
+    console.log(email)
+    console.log(password)
+    const bodyTag=document.getElementById("body")
+    const  eventTag=document.getElementById("events")
+    bodyTag.removeChild(eventTag)
+    //window.location.assign('about.html')
+
+}
+        </script>
+          
+       
+    </head>
+    <body id="body" >
+        <h1>Sahyadri College Fest</h1>
+        <h3 id="events">list</h3>
+        <ul>
+            <li>DevHost</li>
+            <li>SHH</li>
+        </ul>
+<input id="email" placeholder="email"/>
+<input id="password" placeholder="password"/>
+<button onclick="login()">Login</button>
+    </body>
+
+</html>

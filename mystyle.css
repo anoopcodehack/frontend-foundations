@@ -1,0 +1,25 @@
+
+    body {background-color: rgb(147, 226, 226);}
+    img{shape-image-threshold: unset;}
+    h1 {text-align: center;
+    color: rgb(131, 29, 14);}
+    p{text-align: justify;
+    font-size:x-large;
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;}
+table, th, td {
+ border: #f44336 solid 2px;
+ border-collapse: collapse;
+}
+
+    h1 {font-style: oblique;}
+   a:link, a:visited {
+  background-color: #f44336;
+  color: white;
+  padding: 15px 25px;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+}
+
+
+

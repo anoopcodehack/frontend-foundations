@@ -1,0 +1,53 @@
+<html>
+    <head>
+        <title>student page</title>
+        <style>
+            input{
+                width: 100px; ;
+            }
+        </style>
+        <script>
+            function addStudent(){
+                const usnTag=document.getElementById("usn")
+                const usn=usnTag.value
+
+                const nameTag=document.getElementById("name")
+                const name=nameTag.value
+
+                const marksTag=document.getElementById("marks")
+                const marks=marksTag.value
+
+                const studentListTag=document.getElementById("studentList")
+
+                const studentElement=document.createElement("div")
+                studentElement.id=name;
+                studentElement.style.border="2px solid black"
+                studentElementinnerHTML=` <h1>${name}</h1>
+                <h3>${usn}</h3>
+                <h3>${marks}</h3>`
+                studentListTag.appendChild(studentElement)
+
+                
+            }
+        </script>
+    </head>
+    <body>
+
+        <div>
+            <input id="usn" placeholder="usn"/>
+            <input id="name" placeholder="name"/>
+            <input id="marks" placeholder="marks"/>
+            <button onclick="addStudent()">Add</button>
+
+        </div>
+        <ul id="studentList">
+            <div id="studentItem">
+                <h1>Name</h1>
+                <h3>USN</h3>
+        
+        </div>
+        
+    </body>
+
+
+</html>
